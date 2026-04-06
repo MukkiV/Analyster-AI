@@ -1,0 +1,38 @@
+1. what is a t-test?
+2. show a bar chart of patients admitted by service
+3. show weekly trend of patient satisfaction
+4. plot staff morale vs patient satisfaction scatter
+5. which service has the highest satisfaction?
+6. give me 8 KPI metrics for this dataset
+7. using SQL show total admitted and refused per service
+8. using SQL join staff and staff_schedule to show absence rate by role
+9. H0: mean patient satisfaction = 75, H1: mean > 75, test at alpha 0.05
+10. test if staff morale is significantly different across services using ANOVA
+11. train a model to predict patients_admitted
+12. build a regression model to predict patient satisfaction
+
+
+Analysis (complex charts)
+
+1. show a heatmap of average patient satisfaction across service and event type
+2. plot a dual axis chart showing weekly trend of patients admitted and staff morale over all 52 weeks
+3. show a grouped bar chart comparing patients admitted vs patients refused for each service side by side
+4. using SQL join staff_schedule and services_weekly on week and service to show which weeks had both low staff attendance below 55% and high patient refusal above 100, show week service attendance and refused
+5. using SQL find the top 2 staff members per service with the highest absence count from staff_schedule
+6. H0: mean patients_refused is the same during flu events and no events, H1: flu events cause more refusals, test at alpha 0.05
+7. H0: there is no correlation between available_beds and patients_admitted, H1: there is a positive correlation, test at alpha 0.01
+8. train a model to predict patients_refused using available_beds patients_request staff_morale patient_satisfaction service and event, compare random forest gradient boosting and linear regression
+9. build a classification model to predict whether staff will be absent present column using week role and service, show feature importance and confusion matrix
+10. which service has the worst ratio of patients refused to patients requested, calculate the refusal rate per service per month and show a line chart of how each service refusal rate changes over the 52 weeks
+
+
+
+
+
+
+
+
+
+
+
+
